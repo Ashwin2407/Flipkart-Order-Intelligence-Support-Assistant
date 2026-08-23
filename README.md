@@ -33,7 +33,7 @@ The project is structured into three core components:
 │       └── sample_images/
 │
 ├── Part 3/
-│   ├── agent_system.py
+│   ├── agent.py
 │   ├── data/
 │   │   └── store_policy.md
 │   └── transcripts/
