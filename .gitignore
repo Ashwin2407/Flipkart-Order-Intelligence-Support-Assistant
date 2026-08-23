@@ -1,0 +1,6 @@
+# Part 2 downloaded Fashion-MNIST dataset
+Part 2/data/FashionMNIST/
+
+# Python cache
+__pycache__/
+*.pyc
