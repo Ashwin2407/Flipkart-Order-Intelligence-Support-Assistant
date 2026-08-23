@@ -1,0 +1,7 @@
+QUERY: What is the return window for apparel products?
+INTENT: policy
+RESPONSE: {
+  "answer": "According to Flipkart policy: Apparel and Footwear products are eligible for return or exchange within 7 days of delivery.",
+  "source": "policy_kb",
+  "confidence": 0.6218
+}

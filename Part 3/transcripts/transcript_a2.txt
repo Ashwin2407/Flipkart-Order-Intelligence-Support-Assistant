@@ -1,0 +1,7 @@
+QUERY: How long do COD refunds take to process?
+INTENT: policy
+RESPONSE: {
+  "answer": "According to Flipkart policy: Refunds process within 24 to 48 hours after quality check approval.",
+  "source": "policy_kb",
+  "confidence": 0.6527
+}

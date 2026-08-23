@@ -1,0 +1,7 @@
+QUERY: Classify product image 00_ankle_boot.png
+INTENT: image_classification
+RESPONSE: {
+  "answer": "Product image classified as 'Bag' with 93.8% confidence.",
+  "source": "image_classifier_tool",
+  "confidence": 0.9385
+}

@@ -1,0 +1,7 @@
+QUERY: What is Flipkart's warranty policy on spaceship purchases?
+INTENT: policy
+RESPONSE: {
+  "answer": "According to Flipkart policy: Refurbished goods sold under Flipkart 2GUD carry a 6-month seller warranty.",
+  "source": "policy_kb",
+  "confidence": 0.6815
+}

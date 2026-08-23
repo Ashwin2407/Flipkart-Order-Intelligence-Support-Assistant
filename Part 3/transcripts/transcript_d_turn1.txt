@@ -1,0 +1,7 @@
+QUERY: My order #9921 is delayed.
+INTENT: return_risk
+RESPONSE: {
+  "answer": "Order return risk analyzed. Probability: 45.0% | Risk Bucket: Medium.",
+  "source": "return_risk_tool",
+  "confidence": 0.95
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "chunk_id": "POL001_CHUNK_1",
+    "document_id": "POL001",
+    "title": "Apparel Return Window",
+    "text": "Apparel items can generally be returned within 7 days of delivery."
+  },
+  {
+    "chunk_id": "POL001_CHUNK_2",
+    "document_id": "POL001",
+    "title": "Apparel Return Window",
+    "text": "The item should be unused, unworn, and in its original condition."
+  },
+  {
+    "chunk_id": "POL002_CHUNK_1",
+    "document_id": "POL002",
+    "title": "Footwear Return Window",
+    "text": "Footwear can generally be returned within 7 days of delivery."
+  },
+  {
+    "chunk_id": "POL002_CHUNK_2",
+    "document_id": "POL002",
+    "title": "Footwear Return Window",
+    "text": "Shoes should be unused and returned with the original packaging."
+  },
+  {
+    "chunk_id": "POL003_CHUNK_1",
+    "document_id": "POL003",
+    "title": "Electronics Return Window",
+    "text": "Electronics are generally eligible for return within 7 days of delivery."
+  },
+  {
+    "chunk_id": "POL003_CHUNK_2",
+    "document_id": "POL003",
+    "title": "Electronics Return Window",
+    "text": "Some electronic products may require brand or service-centre verification."
+  },
+  {
+    "chunk_id": "POL004_CHUNK_1",
+    "document_id": "POL004",
+    "title": "Home Products Return Window",
+    "text": "Eligible home products can generally be returned within 7 days of delivery."
+  },
+  {
+    "chunk_id": "POL004_CHUNK_2",
+    "document_id": "POL004",
+    "title": "Home Products Return Window",
+    "text": "The product must be unused and should be returned in suitable original packaging."
+  },
+  {
+    "chunk_id": "POL005_CHUNK_1",
+    "document_id": "POL005",
+    "title": "COD Refund Timeline",
+    "text": "For eligible COD returns, the refund is normally processed after the returned item passes the required verification."
+  },
+  {
+    "chunk_id": "POL005_CHUNK_2",
+    "document_id": "POL005",
+    "title": "COD Refund Timeline",
+    "text": "The refund may take several business days to reach the customer's eligible refund account."
+  },
+  {
+    "chunk_id": "POL006_CHUNK_1",
+    "document_id": "POL006",
+    "title": "Prepaid Refund Timeline",
+    "text": "For prepaid orders, an approved refund is normally sent back through the original payment method."
+  },
+  {
+    "chunk_id": "POL006_CHUNK_2",
+    "document_id": "POL006",
+    "title": "Prepaid Refund Timeline",
+    "text": "Processing time can vary depending on the payment provider."
+  },
+  {
+    "chunk_id": "POL007_CHUNK_1",
+    "document_id": "POL007",
+    "title": "Standard Delivery SLA",
+    "text": "Standard delivery timelines depend on the delivery location and seller."
+  },
+  {
+    "chunk_id": "POL007_CHUNK_2",
+    "document_id": "POL007",
+    "title": "Standard Delivery SLA",
+    "text": "The expected delivery date displayed for the order is the primary delivery SLA."
+  },
+  {
+    "chunk_id": "POL008_CHUNK_1",
+    "document_id": "POL008",
+    "title": "Delayed Delivery",
+    "text": "If an order passes its expected delivery date, the customer can check the latest tracking update before requesting further delivery support."
+  },
+  {
+    "chunk_id": "POL009_CHUNK_1",
+    "document_id": "POL009",
+    "title": "Reverse Pickup Eligibility",
+    "text": "Reverse pickup is available for eligible return requests in supported serviceable locations."
+  },
+  {
+    "chunk_id": "POL009_CHUNK_2",
+    "document_id": "POL009",
+    "title": "Reverse Pickup Eligibility",
+    "text": "Pickup availability depends on the item, seller, and delivery location."
+  },
+  {
+    "chunk_id": "POL010_CHUNK_1",
+    "document_id": "POL010",
+    "title": "Return Condition",
+    "text": "Returned products should normally be in the condition required by the applicable return policy."
+  },
+  {
+    "chunk_id": "POL010_CHUNK_2",
+    "document_id": "POL010",
+    "title": "Return Condition",
+    "text": "Missing accessories, damage, or signs of use may affect eligibility."
+  },
+  {
+    "chunk_id": "POL011_CHUNK_1",
+    "document_id": "POL011",
+    "title": "Damaged Product",
+    "text": "Customers should report a damaged product as soon as possible after delivery."
+  },
+  {
+    "chunk_id": "POL011_CHUNK_2",
+    "document_id": "POL011",
+    "title": "Damaged Product",
+    "text": "The support process may require photographs or additional verification."
+  },
+  {
+    "chunk_id": "POL012_CHUNK_1",
+    "document_id": "POL012",
+    "title": "Wrong Product",
+    "text": "If the delivered product differs from the ordered product, the customer should raise a return or replacement request through the order support flow."
+  },
+  {
+    "chunk_id": "POL013_CHUNK_1",
+    "document_id": "POL013",
+    "title": "Replacement Eligibility",
+    "text": "Replacement availability depends on the product and seller policy."
+  },
+  {
+    "chunk_id": "POL013_CHUNK_2",
+    "document_id": "POL013",
+    "title": "Replacement Eligibility",
+    "text": "A replacement may be offered instead of a refund when the item is eligible."
+  },
+  {
+    "chunk_id": "POL014_CHUNK_1",
+    "document_id": "POL014",
+    "title": "Non-Returnable Products",
+    "text": "Some products may be excluded from normal returns for hygiene, safety, or other product-specific reasons."
+  },
+  {
+    "chunk_id": "POL014_CHUNK_2",
+    "document_id": "POL014",
+    "title": "Non-Returnable Products",
+    "text": "The product page and order policy should be checked."
+  }
+]
