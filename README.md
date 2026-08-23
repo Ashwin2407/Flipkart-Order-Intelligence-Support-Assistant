@@ -9,3 +9,17 @@ payment_method is highly predictive because COD orders have a substantially high
 
 Root-cause Analysis
 The Random Forest performs substantially worse for Prepaid_Card orders, with recall of only 2.04% compared with 54.95% overall. A specific next step would be to introduce a payment-method-specific decision threshold for Prepaid_Card orders, calibrated on validation data, so that the model flags these orders at a lower probability threshold and improves detection of returns without changing the model itself.
+## Part 2 -- Product Image Categoriser
+
+### Performance Results
+* **Final Held-Out Test Set Accuracy:** **87.86%**
+
+### Catalog Confusion Analysis
+
+#### 1. Confusion Pair: Shirt (Class 6) vs. Coat (Class 4) / T-shirt (Class 0)
+* **Misclassification Pattern:** 147 actual `Coat` images were predicted as `Shirt`, and 146 actual `Shirt` images were predicted as `T-shirt/top`.
+* **Visual Silhouette Justification:** Shirts, coats, and T-shirts share nearly identical upper-torso outlines in low-resolution grayscale images. Distinguishing fine features like buttons or collars without color cues causes spatial overlap.
+
+#### 2. Confusion Pair: Coat (Class 4) vs. Pullover (Class 2)
+* **Misclassification Pattern:** 74 actual `Coat` images were predicted as `Pullover`, and 50 actual `Pullover` images were predicted as `Coat`.
+* **Visual Silhouette Justification:** Both items represent long-sleeved outerwear covering the torso. Without fabric texture cues, an unbuttoned coat presents a silhouette nearly indistinguishable from a standard crewneck pullover.
